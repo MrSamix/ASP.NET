@@ -1,0 +1,11 @@
+﻿@model Car
+
+
+<div class="card mt-2">
+  <div class="card-body">
+	<h5 class="card-title">@Model.Model</h5>
+	<h6 class="card-subtitle mb-2 text-muted">@Model.Color</h6>
+	<p class="card-text">Year: @Model.Year</p>
+	<p class="card-text">Price: <span class="badge bg-primary">@Model.Price$</span></p>
+	<a asp-action="Index" class="card-link btn btn-primary">Back to List</a>
+</div>
